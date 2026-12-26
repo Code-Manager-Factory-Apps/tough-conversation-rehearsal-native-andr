@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Minimal capabilities scoped strictly to the main local Talk it through window.",
+  "windows": ["main"],
+  "local": true,
+  "permissions": [
+    "core:window:allow-set-title",
+    "core:window:allow-show",
+    "core:window:allow-close",
+    "core:webview:default",
+    "runtime-bridge"
+  ]
+}

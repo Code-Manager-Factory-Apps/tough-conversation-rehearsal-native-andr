@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Talk it through mark">
+  <title>Talk it through</title>
+  <!-- Primary teal speech bubble (your voice) -->
+  <path
+    d="M22 24h58c9.941 0 18 8.059 18 18v24c0 9.941-8.059 18-18 18H44l-18 14c-1.8 1.4-4 .1-4-2.2V42c0-9.941 8.059-18 18-18z"
+    fill="#176f65"
+  />
+  <!-- Subtle inner dialogue lines -->
+  <rect x="36" y="45" width="38" height="6" rx="3" fill="#f6f2e9" opacity="0.92" />
+  <rect x="36" y="59" width="24" height="6" rx="3" fill="#f6f2e9" opacity="0.72" />
+  <!-- Paired warm terracotta speech bubble (the other side) -->
+  <path
+    d="M66 64h38c7.732 0 14 6.268 14 14v16c0 7.732-6.268 14-14 14h-4v11.5c0 2-2.2 3.1-3.8 1.9L81 108H66c-7.732 0-14-6.268-14-14V78c0-7.732 6.268-14 14-14z"
+    fill="#c48755"
+    stroke="#f6f2e9"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <circle cx="77" cy="86" r="3.2" fill="#fffefa" />
+  <circle cx="88" cy="86" r="3.2" fill="#fffefa" />
+  <circle cx="99" cy="86" r="3.2" fill="#fffefa" />
+</svg>

@@ -1,0 +1,8 @@
+[[permission]]
+identifier = "runtime-bridge"
+description = "Allows querying runtime capabilities and validating camera guidance or local QR image imports."
+commands.allow = [
+  "get_runtime_info",
+  "validate_camera_purpose",
+  "validate_qr_image"
+]
