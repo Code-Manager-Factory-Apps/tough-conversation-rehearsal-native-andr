@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDisplayName</key>
+  <string>Talk it through</string>
+  <key>NSCameraUsageDescription</key>
+  <string>Talk it through uses the camera only when you choose to scan a friend's pairing QR code. You can decline and import a QR image instead.</string>
+  <key>NSPhotoLibraryUsageDescription</key>
+  <string>Talk it through reads a selected image only when you choose to import a pairing QR code.</string>
+  <key>UILaunchStoryboardName</key>
+  <string>LaunchScreen</string>
+</dict>
+</plist>
