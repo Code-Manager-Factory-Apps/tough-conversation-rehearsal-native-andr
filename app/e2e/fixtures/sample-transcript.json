@@ -1,0 +1,21 @@
+{
+  "title": "A raise conversation with Morgan",
+  "scenario": {
+    "topic": "Discussing a raise after taking on release planning",
+    "counterpart": "Morgan",
+    "role": "my manager",
+    "goal": "agree on a salary review and a date to revisit it",
+    "constraints": ["Keep the conversation respectful", "I need a clear next step"]
+  },
+  "exchanges": [
+    {
+      "you": "I would like to discuss a salary adjustment that reflects the release planning I have taken on. Could we agree on a review date?",
+      "other": "I can see why you want the extra responsibility recognised. Morgan has a budget review next month; what evidence should I bring to that conversation?"
+    },
+    {
+      "you": "I can share the delivery notes and the planning work. I also need us to choose a date now so this does not drift.",
+      "other": "That is fair. Let us meet on the 14th, review the scope and salary bands, and write down what would support an adjustment."
+    }
+  ],
+  "note": "Original fictional fixture for harness checks; not a prediction of a real person's response."
+}
