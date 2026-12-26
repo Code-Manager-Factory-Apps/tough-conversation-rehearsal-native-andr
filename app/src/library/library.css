@@ -1,0 +1,156 @@
+.library-page {
+  display: grid;
+  gap: 24px;
+}
+
+.library-toolbar {
+  display: grid;
+  gap: 14px;
+}
+
+.library-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.library-tab {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--muted);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.library-tab[aria-pressed="true"] {
+  border-color: var(--teal);
+  background: #dcebe5;
+  color: var(--teal-dark);
+}
+
+.library-search {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+}
+
+.library-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.library-list {
+  display: grid;
+  gap: 14px;
+}
+
+.library-card {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  display: grid;
+  gap: 12px;
+}
+
+.library-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.library-card-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.library-card-meta {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.library-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.library-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #ece7da;
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.library-badge.is-branch {
+  background: #dcebe5;
+  color: var(--teal-dark);
+}
+
+.library-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.library-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: #f8f5ed;
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.library-btn:hover {
+  border-color: #9ebdb3;
+}
+
+.library-btn-primary {
+  border-color: var(--teal);
+  background: var(--teal);
+  color: #ffffff;
+}
+
+.library-btn-primary:hover {
+  background: var(--teal-dark);
+}
+
+.library-empty {
+  padding: 22px;
+  border: 1px dashed var(--line);
+  border-radius: 15px;
+  background: var(--card);
+  display: grid;
+  gap: 12px;
+}
+
+@media (max-width: 700px) {
+  .library-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
